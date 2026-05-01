@@ -1,0 +1,59 @@
+{
+  "accuracy": 84.5,
+  "roc_auc": 91.94,
+  "confusion_matrix": [
+    [
+      108,
+      13
+    ],
+    [
+      18,
+      61
+    ]
+  ],
+  "labels": [
+    "Retained",
+    "Churned"
+  ],
+  "report": {
+    "0": {
+      "precision": 0.8571428571428571,
+      "recall": 0.8925619834710744,
+      "f1-score": 0.8744939271255061,
+      "support": 121.0
+    },
+    "1": {
+      "precision": 0.8243243243243243,
+      "recall": 0.7721518987341772,
+      "f1-score": 0.7973856209150327,
+      "support": 79.0
+    },
+    "accuracy": 0.845,
+    "macro avg": {
+      "precision": 0.8407335907335907,
+      "recall": 0.8323569411026258,
+      "f1-score": 0.8359397740202694,
+      "support": 200.0
+    },
+    "weighted avg": {
+      "precision": 0.8441795366795367,
+      "recall": 0.845,
+      "f1-score": 0.8440361461723691,
+      "support": 200.0
+    }
+  },
+  "feature_importance": {
+    "nps_score": 0.0875433087348938,
+    "support_tickets": 0.08248810470104218,
+    "active_days": 0.07480978965759277,
+    "engagement_rate": 0.07359969615936279,
+    "billing_amount": 0.061040524393320084,
+    "price_to_tenure": 0.06070367246866226,
+    "support_intensity": 0.056558556854724884,
+    "is_autopay": 0.05108555033802986,
+    "tenure_months": 0.043742839246988297,
+    "sla_breaches": 0.041828785091638565
+  },
+  "churn_rate": 39.5,
+  "total_customers": 1000
+}
